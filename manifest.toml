@@ -7,7 +7,7 @@ name = "ARKALIB"
 description.en = "Create and track budgets without requiring advanced accounting knowledge."
 description.fr = "Créer et de suivre des budgets en toute simplicité sans notion comptable avancée."
 
-version = "2026.10.29~ynh1"
+version = "2026.12.04~ynh1"
 
 maintainers = []
 
@@ -58,8 +58,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://github.com/BaptisteCHRPN/arkalib/archive/84a8d384429076c6af815c21c76930ef4d7c7484.tar.gz"
-        sha256 = "5978518b46b50cd0f0dc3c80e78f933cbcc2a37f70aff6fa68d422812a9a69ac"
+        url = "https://github.com/BaptisteCHRPN/arkalib/archive/642f8befc82db839d23e15aa51e182b106107248.tar.gz"
+        sha256 = "c304b22fe198c10d1c9c7e0174f24aac14570eabcc88823a6dd1f3e1228073e3"
 
         autoupdate.strategy = "latest_github_commit"
 
