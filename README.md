@@ -8,7 +8,7 @@ It shall NOT be edited by hand.
   ARKALIB, packaged for YunoHost
 </h1>
 
-Create and track budgets without requiring advanced accounting knowledge.
+Create and track budgets without requiring advanced accounting knowledge
 
 [![Version: 2026.12.04~ynh1](https://img.shields.io/badge/Version-2026.12.04~ynh1-rgb(18,138,11)?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/arkalib/)
 
