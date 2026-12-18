@@ -4,25 +4,26 @@ packaging_format = 2
 
 id = "arkalib"
 name = "ARKALIB"
-description.en = "Create and track budgets without requiring advanced accounting knowledge."
-description.fr = "Créer et de suivre des budgets en toute simplicité sans notion comptable avancée."
+description.en = "Create and track budgets without requiring advanced accounting knowledge"
+description.fr = "Créer et de suivre des budgets sans notion comptable avancée"
 
-version = "2026.10.29~ynh1"
+version = "2026.12.04~ynh1"
 
 maintainers = []
 
 [upstream]
 license = "MIT"
-
 code = "https://github.com/BaptisteCHRPN/arkalib"
 
 [integration]
-yunohost = ">= 12.1.17"
+yunohost = ">= 12.1.40"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = false
+
 ldap = false
 sso = false
+
 disk = "50M"
 ram.build = "50M"
 ram.runtime = "50M"
@@ -58,8 +59,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://github.com/BaptisteCHRPN/arkalib/archive/84a8d384429076c6af815c21c76930ef4d7c7484.tar.gz"
-        sha256 = "5978518b46b50cd0f0dc3c80e78f933cbcc2a37f70aff6fa68d422812a9a69ac"
+        url = "https://github.com/BaptisteCHRPN/arkalib/archive/642f8befc82db839d23e15aa51e182b106107248.tar.gz"
+        sha256 = "c304b22fe198c10d1c9c7e0174f24aac14570eabcc88823a6dd1f3e1228073e3"
 
         autoupdate.strategy = "latest_github_commit"
 
@@ -74,14 +75,13 @@ ram.runtime = "50M"
 
     [resources.apt]
     packages = [
-        "php8.3-fpm",
-        "php8.3-cli",
-        "php8.3-pdo",
-        "php8.3-mysql",
-        "php8.3-intl",
-        "php8.3-mbstring",
-        "php8.3-xml",
-        "php8.3-fileinfo",
+        "php8.5-cli",
+        "php8.5-pdo",
+        "php8.5-mysql",
+        "php8.5-intl",
+        "php8.5-mbstring",
+        "php8.5-xml",
+        "php8.5-fileinfo",
         "mariadb-server",
     ]
 
@@ -89,4 +89,4 @@ ram.runtime = "50M"
     type = "mysql"
 
     [resources.composer]
-    version = "2.8.3"
+    version = "2.10.2"
